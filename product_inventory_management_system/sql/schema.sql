@@ -1,1 +1,0 @@
-CREATE TABLE products(id NUMBER PRIMARY KEY, name VARCHAR2(50));
